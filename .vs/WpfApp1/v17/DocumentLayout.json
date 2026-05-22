@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|c:\\users\\admin\\source\\repos\\wpfapp1\\wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|C:\\Users\\Admin\\source\\repos\\WpfApp1\\wpfapp1\\model\\bookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\model\\bookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|C:\\Users\\Admin\\source\\repos\\WpfApp1\\wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|C:\\Users\\Admin\\source\\repos\\WpfApp1\\wpfapp1\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|C:\\Users\\Admin\\source\\repos\\WpfApp1\\wpfapp1\\model\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\model\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|C:\\Users\\Admin\\source\\repos\\WpfApp1\\wpfapp1\\model\\genres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\model\\genres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|C:\\Users\\Admin\\source\\repos\\WpfApp1\\wpfapp1\\model\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{E623BE07-9B46-4BDB-8CDD-5EF013AF58BA}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\model\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\App.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:28:20.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Books.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\Model\\Books.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Model\\Books.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\Model\\Books.cs",
+              "RelativeToolTip": "WpfApp1\\Model\\Books.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:28:15.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Genres.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\Model\\Genres.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Model\\Genres.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\Model\\Genres.cs",
+              "RelativeToolTip": "WpfApp1\\Model\\Genres.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:28:14.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAcwHcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T08:12:10.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T08:12:11.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\Model\\BookViewModel.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Model\\BookViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\Model\\BookViewModel.cs",
+              "RelativeToolTip": "WpfApp1\\Model\\BookViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T08:22:07.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\Model\\Model1.edmx",
+              "RelativeDocumentMoniker": "WpfApp1\\Model\\Model1.edmx",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp1\\WpfApp1\\Model\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "WpfApp1\\Model\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-05-19T08:13:17.324Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
